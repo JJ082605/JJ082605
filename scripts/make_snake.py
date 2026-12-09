@@ -14,9 +14,9 @@ COLS, ROWS = 52, 7
 CELL, GAP = 11, 3
 PITCH = CELL + GAP
 PAD = 10
-LOOP = 18.0          # seconds per loop
-TRAVEL_END = 0.80    # share of the loop the snake spends moving
-FADE_START, FADE_END = 0.84, 0.94
+LOOP = 60.0          # seconds per loop (~144 ms per cell step)
+TRAVEL_END = 0.90    # share of the loop the snake spends moving
+FADE_START, FADE_END = 0.93, 0.98  # short pause, then letters fade back
 SEGMENTS = 4
 
 # 5x7 pixel font, '#' = lit.
@@ -32,10 +32,10 @@ FONT = {
 THEMES = {
     "snake.svg": dict(bg="#FAF9F6", empty="#EBE8E0",
                       lit=["#F8BE7A", "#F59E42", "#E58A2C", "#C26A12"],
-                      body="#F59E42", head="#C26A12"),
+                      body="#141413", head="#3D3D3A"),
     "snake-dark.svg": dict(bg="#131B33", empty="#1C2748",
                            lit=["#FBD9B0", "#F8BE7A", "#F59E42", "#C26A12"],
-                           body="#F59E42", head="#C26A12"),
+                           body="#EDF0F8", head="#FFFFFF"),
 }
 
 
